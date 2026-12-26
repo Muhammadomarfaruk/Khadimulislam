@@ -16,5 +16,30 @@
    "sizes": "512x512",
    "type": "image/png"
   }
+ ],
+ "id": "khadimul-islam-boys",
+ "description": "বড়হিস্যা খাদিমুল ইসলাম জহির উদ্দিন মুন্সী মডেল মাদরাসার ব্যবস্থাপনা অ্যাপ: ছাত্র, হাজিরা, ফলাফল, ফি ও হিসাব।",
+ "orientation": "portrait",
+ "lang": "bn",
+ "scope": "./",
+ "screenshots": [
+  {
+   "src": "screenshot-1.png",
+   "sizes": "780x1688",
+   "type": "image/png",
+   "form_factor": "narrow"
+  },
+  {
+   "src": "screenshot-2.png",
+   "sizes": "780x1688",
+   "type": "image/png",
+   "form_factor": "narrow"
+  },
+  {
+   "src": "screenshot-wide.png",
+   "sizes": "1280x720",
+   "type": "image/png",
+   "form_factor": "wide"
+  }
  ]
 }
